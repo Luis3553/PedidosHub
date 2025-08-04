@@ -1,0 +1,11 @@
+.navbar {
+    @apply bg-green-950/80 min-w-56 grow;
+}
+
+.menu-title {
+    @apply flex items-center py-4 pl-5 text-white cursor-pointer pr-7 hover:text-gray-100 bg-green-950/90 hover:bg-green-950/80;
+}
+
+.sub-menu {
+    @apply flex items-center pl-10 overflow-hidden text-white transition-all duration-200 cursor-pointer pr-7 hover:bg-green-950/20 group-hover:py-4;
+}
